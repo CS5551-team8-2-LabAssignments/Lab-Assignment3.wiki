@@ -63,6 +63,5 @@ Developed coding for the login using facebook to the app and connected the fireb
 
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-Assignment3/blob/master/Documentation/11%20Code%20for%20google%20vision%20API%20in%20java.png)
 
-****References :**** Youtube
-             Stack over flow
+****References :**** Youtube, Stack over flow
 
